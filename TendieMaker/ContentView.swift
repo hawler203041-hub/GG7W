@@ -28,8 +28,6 @@ struct ContentView: View {
             TabView(selection: $selectedTab) {
                 buildTab
                     .tag(0)
-                TendieViewerView(previewURL: $previewURL)
-                    .tag(1)
                 aboutTab
                     .tag(2)
             }
@@ -38,8 +36,7 @@ struct ContentView: View {
             // AirCard-style floating pill tab bar
             HStack(spacing: 0) {
                 tabButton(index: 0, icon: "hammer.fill", label: "Build")
-                tabButton(index: 1, icon: "play.fill", label: "Viewer")
-                tabButton(index: 2, icon: "heart.fill", label: "About")
+                tabButton(index: 2, icon: "heart.fill", label: "Settings")
             }
             .padding(8)
             .background(Color(.systemGray6))
