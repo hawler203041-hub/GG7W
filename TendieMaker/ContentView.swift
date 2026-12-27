@@ -482,23 +482,6 @@ struct ContentView: View {
                     }
                     .padding(.vertical, 6)
                     Divider()
-                    HStack {
-                        Text("GG7")
-                            .font(.title2)
-                            .fontWeight(.bold)
-                            .frame(width: 44, height: 44)
-                            .background(Color(.systemGray5))
-                            .clipShape(Circle())
-                        VStack(alignment: .leading) {
-                            Text("GG7")
-                                .font(.headline)
-                            Text("Credits")
-                                .font(.caption)
-                                .foregroundColor(.secondary)
-                        }
-                    }
-                    .padding(.vertical, 6)
-                    Divider()
                     Button {
                         if let url = URL(string: "https://www.tiktok.com/@gurgamotors") {
                             UIApplication.shared.open(url)
