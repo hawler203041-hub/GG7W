@@ -346,7 +346,7 @@ struct TendieViewerView: View {
             }
         }
         .onDisappear { stopPlayback() }
-        .onChange(of: previewURL) { _, newURL in
+        .onChange(of: previewURL) { newURL in
             if let newURL {
                 loadTendie(from: newURL)
                 previewURL = nil

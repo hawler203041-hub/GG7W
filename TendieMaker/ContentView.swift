@@ -21,6 +21,7 @@ struct ContentView: View {
     @State private var previewImage: UIImage?
     @State private var buildLog: [String] = []
     @State private var logExpanded = true
+    @State private var selectedLanguage: String = UserDefaults.standard.string(forKey: "appLanguage") ?? "en"
 
     var body: some View {
         ZStack(alignment: .bottom) {
@@ -116,7 +117,7 @@ struct ContentView: View {
                 ShareSheet(url: outputURL)
             }
         }
-        .onChange(of: showShare) { _, isPresented in
+        .onChange(of: showShare) { isPresented in
             if !isPresented, !isBuilding, outputURL != nil {
                 resetForm()
             }
@@ -356,6 +357,35 @@ struct ContentView: View {
     private var aboutTab: some View {
         ScrollView {
             VStack(spacing: 16) {
+                // Banner
+                VStack(spacing: 4) {
+                    Text("GG7")
+                        .font(.system(size: 34, weight: .black))
+                        .foregroundColor(.white)
+                    Text("TendieMaker")
+                        .font(.caption)
+                        .foregroundColor(.white.opacity(0.85))
+                }
+                .frame(maxWidth: .infinity)
+                .padding(.vertical, 20)
+                .background(LinearGradient(colors: [.blue, .purple], startPoint: .topLeading, endPoint: .bottomTrailing))
+                .cornerRadius(16)
+
+                // Language picker
+                VStack(alignment: .leading, spacing: 8) {
+                    Text("Language")
+                        .font(.headline)
+                    Picker("Language", selection: $selectedLanguage) {
+                        Text("English").tag("en")
+                        Text("Arabic").tag("ar")
+                        Text("Kurdish").tag("ku")
+                    }
+                    .pickerStyle(.menu)
+                    .onChange(of: selectedLanguage) { newValue in
+                        UserDefaults.standard.set(newValue, forKey: "appLanguage")
+                    }
+                }
+
                 // Refresh Wallpaper
                 VStack(alignment: .leading, spacing: 12) {
                     Text("Refresh Wallpaper (Optional)")
@@ -466,6 +496,17 @@ struct ContentView: View {
                                 .font(.caption)
                                 .foregroundColor(.secondary)
                         }
+                    }
+                    .padding(.vertical, 6)
+                    Divider()
+                    Button {
+                        if let url = URL(string: "https://www.tiktok.com/@gurgamotors") {
+                            UIApplication.shared.open(url)
+                        }
+                    } label: {
+                        Label("TikTok", systemImage: "music.note")
+                            .font(.subheadline)
+                            .foregroundColor(.blue)
                     }
                     .padding(.vertical, 6)
                     Divider()
