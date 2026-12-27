@@ -1,0 +1,4 @@
+module TendieMaker {
+header "TendieMaker-Swift.h"
+export *
+}

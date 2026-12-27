@@ -1,0 +1,19 @@
+name: Build IPA
+on: [workflow_dispatch]
+jobs:
+  build:
+    runs-on: macos-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Build
+        run: |
+          xcodebuild -project TendieMaker.xcodeproj -scheme TendieMaker -configuration Release -sdk iphoneos -derivedDataPath build
+      - name: Package IPA
+        run: |
+          mkdir -p Payload
+          cp -r build/Build/Products/Release-iphoneos/TendieMaker.app Payload/
+          zip -r TendieMaker.ipa Payload
+      - uses: actions/upload-artifact@v4
+        with:
+          name: TendieMaker-ipa
+          path: TendieMaker.ipa

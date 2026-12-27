@@ -1,0 +1,11 @@
+Target dependency graph (5 targets)
+Target 'AllExcludingTests' in project 'Aggregate'
+➜ Explicit dependency on target 'TendieMaker-App-product' in project 'TendieMaker-Builder'
+Target 'TendieMaker-App-product' in project 'TendieMaker-Builder'
+➜ Explicit dependency on target 'TendieMaker-product' in project 'TendieMaker'
+Target 'TendieMaker-product' in project 'TendieMaker'
+➜ Explicit dependency on target 'TendieMaker' in project 'TendieMaker'
+➜ Explicit dependency on target 'TendieMaker_TendieMaker' in project 'TendieMaker'
+Target 'TendieMaker' in project 'TendieMaker'
+➜ Explicit dependency on target 'TendieMaker_TendieMaker' in project 'TendieMaker'
+Target 'TendieMaker_TendieMaker' in project 'TendieMaker' (no dependencies)

@@ -1,0 +1,89 @@
+{
+  "" : {
+    "diagnostics" : "/home/cyber3aba/tendies on ios 16/TendieMaker-Project-v1.0.0/TendieMaker/.build/out/Intermediates.noindex/TendieMaker.build/Debug-iphoneos/TendieMaker-t.build/Objects-normal/arm64/TendieMaker-primary.dia",
+    "emit-module-dependencies" : "/home/cyber3aba/tendies on ios 16/TendieMaker-Project-v1.0.0/TendieMaker/.build/out/Intermediates.noindex/TendieMaker.build/Debug-iphoneos/TendieMaker-t.build/Objects-normal/arm64/TendieMaker-primary-emit-module.d",
+    "emit-module-diagnostics" : "/home/cyber3aba/tendies on ios 16/TendieMaker-Project-v1.0.0/TendieMaker/.build/out/Intermediates.noindex/TendieMaker.build/Debug-iphoneos/TendieMaker-t.build/Objects-normal/arm64/TendieMaker-primary-emit-module.dia",
+    "pch" : "/home/cyber3aba/tendies on ios 16/TendieMaker-Project-v1.0.0/TendieMaker/.build/out/Intermediates.noindex/TendieMaker.build/Debug-iphoneos/TendieMaker-t.build/Objects-normal/arm64/TendieMaker-primary-Bridging-header.pch",
+    "swift-dependencies" : "/home/cyber3aba/tendies on ios 16/TendieMaker-Project-v1.0.0/TendieMaker/.build/out/Intermediates.noindex/TendieMaker.build/Debug-iphoneos/TendieMaker-t.build/Objects-normal/arm64/TendieMaker-primary.swiftdeps"
+  },
+  "/home/cyber3aba/tendies on ios 16/TendieMaker-Project-v1.0.0/TendieMaker/.build/out/Intermediates.noindex/TendieMaker.build/Debug-iphoneos/TendieMaker-t.build/DerivedSources/GeneratedAssetSymbols.swift" : {
+    "const-values" : "/home/cyber3aba/tendies on ios 16/TendieMaker-Project-v1.0.0/TendieMaker/.build/out/Intermediates.noindex/TendieMaker.build/Debug-iphoneos/TendieMaker-t.build/Objects-normal/arm64/GeneratedAssetSymbols.swiftconstvalues",
+    "dependencies" : "/home/cyber3aba/tendies on ios 16/TendieMaker-Project-v1.0.0/TendieMaker/.build/out/Intermediates.noindex/TendieMaker.build/Debug-iphoneos/TendieMaker-t.build/Objects-normal/arm64/GeneratedAssetSymbols.d",
+    "diagnostics" : "/home/cyber3aba/tendies on ios 16/TendieMaker-Project-v1.0.0/TendieMaker/.build/out/Intermediates.noindex/TendieMaker.build/Debug-iphoneos/TendieMaker-t.build/Objects-normal/arm64/GeneratedAssetSymbols.dia",
+    "index-unit-output-path" : "/TendieMaker.build/Debug-iphoneos/TendieMaker-t.build/Objects-normal/arm64/GeneratedAssetSymbols.o",
+    "llvm-bc" : "/home/cyber3aba/tendies on ios 16/TendieMaker-Project-v1.0.0/TendieMaker/.build/out/Intermediates.noindex/TendieMaker.build/Debug-iphoneos/TendieMaker-t.build/Objects-normal/arm64/GeneratedAssetSymbols.bc",
+    "object" : "/home/cyber3aba/tendies on ios 16/TendieMaker-Project-v1.0.0/TendieMaker/.build/out/Intermediates.noindex/TendieMaker.build/Debug-iphoneos/TendieMaker-t.build/Objects-normal/arm64/GeneratedAssetSymbols.o",
+    "swift-dependencies" : "/home/cyber3aba/tendies on ios 16/TendieMaker-Project-v1.0.0/TendieMaker/.build/out/Intermediates.noindex/TendieMaker.build/Debug-iphoneos/TendieMaker-t.build/Objects-normal/arm64/GeneratedAssetSymbols.swiftdeps",
+    "swiftmodule" : "/home/cyber3aba/tendies on ios 16/TendieMaker-Project-v1.0.0/TendieMaker/.build/out/Intermediates.noindex/TendieMaker.build/Debug-iphoneos/TendieMaker-t.build/Objects-normal/arm64/GeneratedAssetSymbols~partial.swiftmodule"
+  },
+  "/home/cyber3aba/tendies on ios 16/TendieMaker-Project-v1.0.0/TendieMaker/.build/out/Intermediates.noindex/TendieMaker.build/Debug-iphoneos/TendieMaker-t.build/DerivedSources/resource_bundle_accessor.swift" : {
+    "const-values" : "/home/cyber3aba/tendies on ios 16/TendieMaker-Project-v1.0.0/TendieMaker/.build/out/Intermediates.noindex/TendieMaker.build/Debug-iphoneos/TendieMaker-t.build/Objects-normal/arm64/resource_bundle_accessor.swiftconstvalues",
+    "dependencies" : "/home/cyber3aba/tendies on ios 16/TendieMaker-Project-v1.0.0/TendieMaker/.build/out/Intermediates.noindex/TendieMaker.build/Debug-iphoneos/TendieMaker-t.build/Objects-normal/arm64/resource_bundle_accessor.d",
+    "diagnostics" : "/home/cyber3aba/tendies on ios 16/TendieMaker-Project-v1.0.0/TendieMaker/.build/out/Intermediates.noindex/TendieMaker.build/Debug-iphoneos/TendieMaker-t.build/Objects-normal/arm64/resource_bundle_accessor.dia",
+    "index-unit-output-path" : "/TendieMaker.build/Debug-iphoneos/TendieMaker-t.build/Objects-normal/arm64/resource_bundle_accessor.o",
+    "llvm-bc" : "/home/cyber3aba/tendies on ios 16/TendieMaker-Project-v1.0.0/TendieMaker/.build/out/Intermediates.noindex/TendieMaker.build/Debug-iphoneos/TendieMaker-t.build/Objects-normal/arm64/resource_bundle_accessor.bc",
+    "object" : "/home/cyber3aba/tendies on ios 16/TendieMaker-Project-v1.0.0/TendieMaker/.build/out/Intermediates.noindex/TendieMaker.build/Debug-iphoneos/TendieMaker-t.build/Objects-normal/arm64/resource_bundle_accessor.o",
+    "swift-dependencies" : "/home/cyber3aba/tendies on ios 16/TendieMaker-Project-v1.0.0/TendieMaker/.build/out/Intermediates.noindex/TendieMaker.build/Debug-iphoneos/TendieMaker-t.build/Objects-normal/arm64/resource_bundle_accessor.swiftdeps",
+    "swiftmodule" : "/home/cyber3aba/tendies on ios 16/TendieMaker-Project-v1.0.0/TendieMaker/.build/out/Intermediates.noindex/TendieMaker.build/Debug-iphoneos/TendieMaker-t.build/Objects-normal/arm64/resource_bundle_accessor~partial.swiftmodule"
+  },
+  "/home/cyber3aba/tendies on ios 16/TendieMaker-Project-v1.0.0/TendieMaker/TendieMaker/ContentView.swift" : {
+    "const-values" : "/home/cyber3aba/tendies on ios 16/TendieMaker-Project-v1.0.0/TendieMaker/.build/out/Intermediates.noindex/TendieMaker.build/Debug-iphoneos/TendieMaker-t.build/Objects-normal/arm64/ContentView.swiftconstvalues",
+    "dependencies" : "/home/cyber3aba/tendies on ios 16/TendieMaker-Project-v1.0.0/TendieMaker/.build/out/Intermediates.noindex/TendieMaker.build/Debug-iphoneos/TendieMaker-t.build/Objects-normal/arm64/ContentView.d",
+    "diagnostics" : "/home/cyber3aba/tendies on ios 16/TendieMaker-Project-v1.0.0/TendieMaker/.build/out/Intermediates.noindex/TendieMaker.build/Debug-iphoneos/TendieMaker-t.build/Objects-normal/arm64/ContentView.dia",
+    "index-unit-output-path" : "/TendieMaker.build/Debug-iphoneos/TendieMaker-t.build/Objects-normal/arm64/ContentView.o",
+    "llvm-bc" : "/home/cyber3aba/tendies on ios 16/TendieMaker-Project-v1.0.0/TendieMaker/.build/out/Intermediates.noindex/TendieMaker.build/Debug-iphoneos/TendieMaker-t.build/Objects-normal/arm64/ContentView.bc",
+    "object" : "/home/cyber3aba/tendies on ios 16/TendieMaker-Project-v1.0.0/TendieMaker/.build/out/Intermediates.noindex/TendieMaker.build/Debug-iphoneos/TendieMaker-t.build/Objects-normal/arm64/ContentView.o",
+    "swift-dependencies" : "/home/cyber3aba/tendies on ios 16/TendieMaker-Project-v1.0.0/TendieMaker/.build/out/Intermediates.noindex/TendieMaker.build/Debug-iphoneos/TendieMaker-t.build/Objects-normal/arm64/ContentView.swiftdeps",
+    "swiftmodule" : "/home/cyber3aba/tendies on ios 16/TendieMaker-Project-v1.0.0/TendieMaker/.build/out/Intermediates.noindex/TendieMaker.build/Debug-iphoneos/TendieMaker-t.build/Objects-normal/arm64/ContentView~partial.swiftmodule"
+  },
+  "/home/cyber3aba/tendies on ios 16/TendieMaker-Project-v1.0.0/TendieMaker/TendieMaker/GalleryView.swift" : {
+    "const-values" : "/home/cyber3aba/tendies on ios 16/TendieMaker-Project-v1.0.0/TendieMaker/.build/out/Intermediates.noindex/TendieMaker.build/Debug-iphoneos/TendieMaker-t.build/Objects-normal/arm64/GalleryView.swiftconstvalues",
+    "dependencies" : "/home/cyber3aba/tendies on ios 16/TendieMaker-Project-v1.0.0/TendieMaker/.build/out/Intermediates.noindex/TendieMaker.build/Debug-iphoneos/TendieMaker-t.build/Objects-normal/arm64/GalleryView.d",
+    "diagnostics" : "/home/cyber3aba/tendies on ios 16/TendieMaker-Project-v1.0.0/TendieMaker/.build/out/Intermediates.noindex/TendieMaker.build/Debug-iphoneos/TendieMaker-t.build/Objects-normal/arm64/GalleryView.dia",
+    "index-unit-output-path" : "/TendieMaker.build/Debug-iphoneos/TendieMaker-t.build/Objects-normal/arm64/GalleryView.o",
+    "llvm-bc" : "/home/cyber3aba/tendies on ios 16/TendieMaker-Project-v1.0.0/TendieMaker/.build/out/Intermediates.noindex/TendieMaker.build/Debug-iphoneos/TendieMaker-t.build/Objects-normal/arm64/GalleryView.bc",
+    "object" : "/home/cyber3aba/tendies on ios 16/TendieMaker-Project-v1.0.0/TendieMaker/.build/out/Intermediates.noindex/TendieMaker.build/Debug-iphoneos/TendieMaker-t.build/Objects-normal/arm64/GalleryView.o",
+    "swift-dependencies" : "/home/cyber3aba/tendies on ios 16/TendieMaker-Project-v1.0.0/TendieMaker/.build/out/Intermediates.noindex/TendieMaker.build/Debug-iphoneos/TendieMaker-t.build/Objects-normal/arm64/GalleryView.swiftdeps",
+    "swiftmodule" : "/home/cyber3aba/tendies on ios 16/TendieMaker-Project-v1.0.0/TendieMaker/.build/out/Intermediates.noindex/TendieMaker.build/Debug-iphoneos/TendieMaker-t.build/Objects-normal/arm64/GalleryView~partial.swiftmodule"
+  },
+  "/home/cyber3aba/tendies on ios 16/TendieMaker-Project-v1.0.0/TendieMaker/TendieMaker/TendieBuilder.swift" : {
+    "const-values" : "/home/cyber3aba/tendies on ios 16/TendieMaker-Project-v1.0.0/TendieMaker/.build/out/Intermediates.noindex/TendieMaker.build/Debug-iphoneos/TendieMaker-t.build/Objects-normal/arm64/TendieBuilder.swiftconstvalues",
+    "dependencies" : "/home/cyber3aba/tendies on ios 16/TendieMaker-Project-v1.0.0/TendieMaker/.build/out/Intermediates.noindex/TendieMaker.build/Debug-iphoneos/TendieMaker-t.build/Objects-normal/arm64/TendieBuilder.d",
+    "diagnostics" : "/home/cyber3aba/tendies on ios 16/TendieMaker-Project-v1.0.0/TendieMaker/.build/out/Intermediates.noindex/TendieMaker.build/Debug-iphoneos/TendieMaker-t.build/Objects-normal/arm64/TendieBuilder.dia",
+    "index-unit-output-path" : "/TendieMaker.build/Debug-iphoneos/TendieMaker-t.build/Objects-normal/arm64/TendieBuilder.o",
+    "llvm-bc" : "/home/cyber3aba/tendies on ios 16/TendieMaker-Project-v1.0.0/TendieMaker/.build/out/Intermediates.noindex/TendieMaker.build/Debug-iphoneos/TendieMaker-t.build/Objects-normal/arm64/TendieBuilder.bc",
+    "object" : "/home/cyber3aba/tendies on ios 16/TendieMaker-Project-v1.0.0/TendieMaker/.build/out/Intermediates.noindex/TendieMaker.build/Debug-iphoneos/TendieMaker-t.build/Objects-normal/arm64/TendieBuilder.o",
+    "swift-dependencies" : "/home/cyber3aba/tendies on ios 16/TendieMaker-Project-v1.0.0/TendieMaker/.build/out/Intermediates.noindex/TendieMaker.build/Debug-iphoneos/TendieMaker-t.build/Objects-normal/arm64/TendieBuilder.swiftdeps",
+    "swiftmodule" : "/home/cyber3aba/tendies on ios 16/TendieMaker-Project-v1.0.0/TendieMaker/.build/out/Intermediates.noindex/TendieMaker.build/Debug-iphoneos/TendieMaker-t.build/Objects-normal/arm64/TendieBuilder~partial.swiftmodule"
+  },
+  "/home/cyber3aba/tendies on ios 16/TendieMaker-Project-v1.0.0/TendieMaker/TendieMaker/TendieMakerApp.swift" : {
+    "const-values" : "/home/cyber3aba/tendies on ios 16/TendieMaker-Project-v1.0.0/TendieMaker/.build/out/Intermediates.noindex/TendieMaker.build/Debug-iphoneos/TendieMaker-t.build/Objects-normal/arm64/TendieMakerApp.swiftconstvalues",
+    "dependencies" : "/home/cyber3aba/tendies on ios 16/TendieMaker-Project-v1.0.0/TendieMaker/.build/out/Intermediates.noindex/TendieMaker.build/Debug-iphoneos/TendieMaker-t.build/Objects-normal/arm64/TendieMakerApp.d",
+    "diagnostics" : "/home/cyber3aba/tendies on ios 16/TendieMaker-Project-v1.0.0/TendieMaker/.build/out/Intermediates.noindex/TendieMaker.build/Debug-iphoneos/TendieMaker-t.build/Objects-normal/arm64/TendieMakerApp.dia",
+    "index-unit-output-path" : "/TendieMaker.build/Debug-iphoneos/TendieMaker-t.build/Objects-normal/arm64/TendieMakerApp.o",
+    "llvm-bc" : "/home/cyber3aba/tendies on ios 16/TendieMaker-Project-v1.0.0/TendieMaker/.build/out/Intermediates.noindex/TendieMaker.build/Debug-iphoneos/TendieMaker-t.build/Objects-normal/arm64/TendieMakerApp.bc",
+    "object" : "/home/cyber3aba/tendies on ios 16/TendieMaker-Project-v1.0.0/TendieMaker/.build/out/Intermediates.noindex/TendieMaker.build/Debug-iphoneos/TendieMaker-t.build/Objects-normal/arm64/TendieMakerApp.o",
+    "swift-dependencies" : "/home/cyber3aba/tendies on ios 16/TendieMaker-Project-v1.0.0/TendieMaker/.build/out/Intermediates.noindex/TendieMaker.build/Debug-iphoneos/TendieMaker-t.build/Objects-normal/arm64/TendieMakerApp.swiftdeps",
+    "swiftmodule" : "/home/cyber3aba/tendies on ios 16/TendieMaker-Project-v1.0.0/TendieMaker/.build/out/Intermediates.noindex/TendieMaker.build/Debug-iphoneos/TendieMaker-t.build/Objects-normal/arm64/TendieMakerApp~partial.swiftmodule"
+  },
+  "/home/cyber3aba/tendies on ios 16/TendieMaker-Project-v1.0.0/TendieMaker/TendieMaker/TendieViewerView.swift" : {
+    "const-values" : "/home/cyber3aba/tendies on ios 16/TendieMaker-Project-v1.0.0/TendieMaker/.build/out/Intermediates.noindex/TendieMaker.build/Debug-iphoneos/TendieMaker-t.build/Objects-normal/arm64/TendieViewerView.swiftconstvalues",
+    "dependencies" : "/home/cyber3aba/tendies on ios 16/TendieMaker-Project-v1.0.0/TendieMaker/.build/out/Intermediates.noindex/TendieMaker.build/Debug-iphoneos/TendieMaker-t.build/Objects-normal/arm64/TendieViewerView.d",
+    "diagnostics" : "/home/cyber3aba/tendies on ios 16/TendieMaker-Project-v1.0.0/TendieMaker/.build/out/Intermediates.noindex/TendieMaker.build/Debug-iphoneos/TendieMaker-t.build/Objects-normal/arm64/TendieViewerView.dia",
+    "index-unit-output-path" : "/TendieMaker.build/Debug-iphoneos/TendieMaker-t.build/Objects-normal/arm64/TendieViewerView.o",
+    "llvm-bc" : "/home/cyber3aba/tendies on ios 16/TendieMaker-Project-v1.0.0/TendieMaker/.build/out/Intermediates.noindex/TendieMaker.build/Debug-iphoneos/TendieMaker-t.build/Objects-normal/arm64/TendieViewerView.bc",
+    "object" : "/home/cyber3aba/tendies on ios 16/TendieMaker-Project-v1.0.0/TendieMaker/.build/out/Intermediates.noindex/TendieMaker.build/Debug-iphoneos/TendieMaker-t.build/Objects-normal/arm64/TendieViewerView.o",
+    "swift-dependencies" : "/home/cyber3aba/tendies on ios 16/TendieMaker-Project-v1.0.0/TendieMaker/.build/out/Intermediates.noindex/TendieMaker.build/Debug-iphoneos/TendieMaker-t.build/Objects-normal/arm64/TendieViewerView.swiftdeps",
+    "swiftmodule" : "/home/cyber3aba/tendies on ios 16/TendieMaker-Project-v1.0.0/TendieMaker/.build/out/Intermediates.noindex/TendieMaker.build/Debug-iphoneos/TendieMaker-t.build/Objects-normal/arm64/TendieViewerView~partial.swiftmodule"
+  },
+  "/home/cyber3aba/tendies on ios 16/TendieMaker-Project-v1.0.0/TendieMaker/TendieMaker/ZipWriter.swift" : {
+    "const-values" : "/home/cyber3aba/tendies on ios 16/TendieMaker-Project-v1.0.0/TendieMaker/.build/out/Intermediates.noindex/TendieMaker.build/Debug-iphoneos/TendieMaker-t.build/Objects-normal/arm64/ZipWriter.swiftconstvalues",
+    "dependencies" : "/home/cyber3aba/tendies on ios 16/TendieMaker-Project-v1.0.0/TendieMaker/.build/out/Intermediates.noindex/TendieMaker.build/Debug-iphoneos/TendieMaker-t.build/Objects-normal/arm64/ZipWriter.d",
+    "diagnostics" : "/home/cyber3aba/tendies on ios 16/TendieMaker-Project-v1.0.0/TendieMaker/.build/out/Intermediates.noindex/TendieMaker.build/Debug-iphoneos/TendieMaker-t.build/Objects-normal/arm64/ZipWriter.dia",
+    "index-unit-output-path" : "/TendieMaker.build/Debug-iphoneos/TendieMaker-t.build/Objects-normal/arm64/ZipWriter.o",
+    "llvm-bc" : "/home/cyber3aba/tendies on ios 16/TendieMaker-Project-v1.0.0/TendieMaker/.build/out/Intermediates.noindex/TendieMaker.build/Debug-iphoneos/TendieMaker-t.build/Objects-normal/arm64/ZipWriter.bc",
+    "object" : "/home/cyber3aba/tendies on ios 16/TendieMaker-Project-v1.0.0/TendieMaker/.build/out/Intermediates.noindex/TendieMaker.build/Debug-iphoneos/TendieMaker-t.build/Objects-normal/arm64/ZipWriter.o",
+    "swift-dependencies" : "/home/cyber3aba/tendies on ios 16/TendieMaker-Project-v1.0.0/TendieMaker/.build/out/Intermediates.noindex/TendieMaker.build/Debug-iphoneos/TendieMaker-t.build/Objects-normal/arm64/ZipWriter.swiftdeps",
+    "swiftmodule" : "/home/cyber3aba/tendies on ios 16/TendieMaker-Project-v1.0.0/TendieMaker/.build/out/Intermediates.noindex/TendieMaker.build/Debug-iphoneos/TendieMaker-t.build/Objects-normal/arm64/ZipWriter~partial.swiftmodule"
+  }
+}

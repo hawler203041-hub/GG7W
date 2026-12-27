@@ -1,0 +1,27 @@
+{
+  "object" : {
+    "artifacts" : [
+
+    ],
+    "dependencies" : [
+      {
+        "basedOn" : null,
+        "packageRef" : {
+          "identity" : "tendiemaker",
+          "kind" : "fileSystem",
+          "location" : "/home/cyber3aba/tendies on ios 16/TendieMaker-Project-v1.0.0/TendieMaker",
+          "name" : "TendieMaker"
+        },
+        "state" : {
+          "name" : "fileSystem",
+          "path" : "/home/cyber3aba/tendies on ios 16/TendieMaker-Project-v1.0.0/TendieMaker"
+        },
+        "subpath" : "tendiemaker"
+      }
+    ],
+    "prebuilts" : [
+
+    ]
+  },
+  "version" : 7
+}
