@@ -356,7 +356,8 @@ struct ContentView: View {
 
     private var aboutTab: some View {
         ScrollView {
-            VStack(spacing: 16) {
+            VStack(spacing: 16)
+                .environment(\.locale, Locale(identifier: selectedLanguage))
                 // Banner
                 VStack(spacing: 4) {
                     Text("GG7")
@@ -373,12 +374,12 @@ struct ContentView: View {
 
                 // Language picker
                 VStack(alignment: .leading, spacing: 8) {
-                    Text("Language")
+                    Text(L("Language"))
                         .font(.headline)
                     Picker("Language", selection: $selectedLanguage) {
-                        Text("English").tag("en")
-                        Text("Arabic").tag("ar")
-                        Text("Kurdish").tag("ku")
+                        Text(L("English")).tag("en")
+                        Text(L("Arabic")).tag("ar")
+                        Text(L("Kurdish")).tag("ku")
                     }
                     .pickerStyle(.menu)
                     .onChange(of: selectedLanguage) { newValue in
@@ -646,6 +647,16 @@ struct ContentView: View {
         }
     }
 }
+
+    private func L(_ key: String) -> String {
+        let lang = selectedLanguage
+        let table: [String: [String: String]] = [
+            "en": ["Language":"Language","English":"English","Arabic":"Arabic","Kurdish":"Kurdish","TikTok":"TikTok","About":"About"],
+            "ar": ["Language":"اللغة","English":"English","Arabic":"العربية","Kurdish":"الكردية","TikTok":"تيك توك","About":"حول"],
+            "ku": ["Language":"زمان","English":"English","Arabic":"عربی","Kurdish":"Kurdî","TikTok":"TikTok","About":"دەربارە"]
+        ]
+        return table[lang]?[key] ?? key
+    }
 
 // MARK: - Video picker
 
