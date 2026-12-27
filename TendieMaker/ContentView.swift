@@ -373,12 +373,12 @@ struct ContentView: View {
 
                 // Language picker
                 VStack(alignment: .leading, spacing: 8) {
-                    Text(L("Language"))
+                    Text("Language")
                         .font(.headline)
                     Picker("Language", selection: $selectedLanguage) {
-                        Text(L("English")).tag("en")
-                        Text(L("Arabic")).tag("ar")
-                        Text(L("Kurdish")).tag("ku")
+                        Text("English").tag("en")
+                        Text("Arabic").tag("ar")
+                        Text("Kurdish").tag("ku")
                     }
                     .pickerStyle(.menu)
                     .onChange(of: selectedLanguage) { newValue in
